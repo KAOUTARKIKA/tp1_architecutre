@@ -1,0 +1,2 @@
+ma.emsi.dao.DaoImpl
+ma.emsi.metier.MetierImpl
